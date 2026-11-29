@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Invitación Oficial a la inauguración de los Juegos Deportivos Nacionales Escolares de la Educación Básica 2026-2027 - Etapa Región. Escuela Primaria Gabino Barreda (C.C.T. 21EPR01270)." />
+  <meta name="theme-color" content="#001B79" />
+  <title>Invitación Oficial | Juegos Deportivos Nacionales Escolares 2026-2027 - Primaria Gabino Barreda</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Montserrat & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;0,800;0,900;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome para iconografía deportiva e institucional -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Configuración personalizada de Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gb: {
+              navy: '#001B79',
+              royal: '#002395',
+              deep: '#001254',
+              light: '#F0F4FF',
+              sky: '#DCE6FF',
+              gold: '#D4AF37',
+              goldLight: '#F6E7B4',
+            }
+          },
+          fontFamily: {
+            display: ['Montserrat', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          boxShadow: {
+            'shield': '0 20px 45px -10px rgba(0, 27, 121, 0.45)',
+            'card': '0 10px 30px -5px rgba(0, 27, 121, 0.08)',
+            'gold': '0 8px 25px -4px rgba(212, 175, 55, 0.35)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Patrón sutil de pista de atletismo y geometría deportiva */
+    .track-pattern {
+      background-color: #001B79;
+      background-image: 
+        radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.06) 0%, transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(212, 175, 55, 0.12) 0%, transparent 50%),
+        repeating-linear-gradient(
+          -45deg,
+          rgba(255, 255, 255, 0.025) 0px,
+          rgba(255, 255, 255, 0.025) 2px,
+          transparent 2px,
+          transparent 18px
+        );
+    }
+
+    /* Animaciones de aparición suave al hacer scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Flotación suave del escudo */
+    @keyframes floatShield {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .shield-float {
+      animation: floatShield 5s ease-in-out infinite;
+    }
+
+    /* Animación de entrada para modales */
+    @keyframes modalPop {
+      0% { opacity: 0; transform: scale(0.95) translateY(10px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .animate-modal {
+      animation: modalPop 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Brillo dorado sutil */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F6E7B4 0%, #D4AF37 50%, #B8860B 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Optimización para impresión o guardar como PDF */
+    @media print {
+      nav, #toast, #rsvp-modal, #music-control, .no-print {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF !important;
+        color: #000000 !important;
+      }
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .track-pattern {
+        background: #001B79 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .gold-gradient-text {
+        -webkit-text-fill-color: #D4AF37 !important;
+        color: #D4AF37 !important;
+      }
+      iframe {
+        display: none !important;
+      }
+      .print-map-fallback {
+        display: block !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-gb-light text-slate-800 font-sans antialiased selection:bg-gb-navy selection:text-white overflow-x-hidden">
+
+  <!-- Barra de navegación rápida superior -->
+  <nav class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gb-sky/80 shadow-sm" aria-label="Navegación principal">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between gap-2">
+      <a href="#inicio" class="flex items-center gap-2.5 sm:gap-3 group focus:outline-none focus:ring-2 focus:ring-gb-navy rounded-xl p-1">
+        <!-- Mini Escudo SVG -->
+        <svg class="w-8 h-9 sm:w-9 sm:h-10 flex-shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 220 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M110 6 L208 46 C204 148 168 208 110 254 C52 208 16 148 12 46 L110 6 Z" fill="#001B79"/>
+          <path d="M110 15 L199 51 C195 144 162 200 110 243 C58 200 25 144 21 51 L110 15 Z" stroke="#FFFFFF" stroke-width="5"/>
+          <path d="M23 92 L197 92 C190 158 158 204 110 241 C62 204 30 158 23 92 Z" fill="#FFFFFF"/>
+          <text x="110" y="76" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-weight="900" font-size="25" letter-spacing="1.5">PRIMARIA</text>
+          <text x="110" y="160" text-anchor="middle" fill="#001B79" font-family="Montserrat, sans-serif" font-weight="900" font-size="64" letter-spacing="4">G B</text>
+          <path id="navMiniArc" d="M 48 182 Q 110 226 172 182" fill="transparent"/>
+          <text fill="#001B79" font-family="Montserrat, sans-serif" font-weight="900" font-size="23" letter-spacing="2">
+            <textPath href="#navMiniArc" startOffset="50%" text-anchor="middle">OFICIAL</textPath>
+          </text>
+        </svg>
+        <div class="leading-tight">
+          <span class="block font-display font-extrabold text-gb-navy text-[11px] sm:text-sm tracking-wide">PRIMARIA “GABINO BARREDA”</span>
+          <span class="block text-[10px] sm:text-[11px] font-semibold text-slate-500">C.C.T. 21EPR01270</span>
+        </div>
+      </a>
+
+      <!-- Enlaces Desktop -->
+      <div class="hidden md:flex items-center gap-6 text-sm font-semibold text-slate-600">
+        <a href="#detalles" class="hover:text-gb-navy transition-colors py-1">Fecha y Lugar</a>
+        <a href="#invitados" class="hover:text-gb-navy transition-colors py-1">Invitados de Honor</a>
+        <a href="#ubicacion" class="hover:text-gb-navy transition-colors py-1">Ubicación</a>
+      </div>
+
+      <!-- Botón Confirmar Asistencia -->
+      <div class="flex items-center gap-2">
+        <button onclick="openRsvpModal()" id="nav-rsvp-btn" class="bg-gb-navy hover:bg-gb-royal text-white text-xs sm:text-sm font-display font-bold px-3.5 sm:px-4 py-2.5 rounded-full shadow-md hover:shadow-lg transition-all active:scale-95 flex items-center gap-2">
+          <i class="fa-solid fa-check-circle text-gb-gold"></i>
+          <span id="nav-rsvp-text">Confirmar Asistencia</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Sub-barra de navegación rápida exclusiva para móviles -->
+    <div class="flex md:hidden items-center justify-around border-t border-gb-sky/60 bg-gb-light/70 py-1.5 px-2 text-[11px] font-display font-bold text-gb-navy">
+      <a href="#detalles" class="px-2.5 py-1 rounded-lg hover:bg-white transition-colors flex items-center gap-1.5">
+        <i class="fa-regular fa-calendar text-gb-gold"></i> Fecha
+      </a>
+      <a href="#invitados" class="px-2.5 py-1 rounded-lg hover:bg-white transition-colors flex items-center gap-1.5">
+        <i class="fa-solid fa-users text-gb-gold"></i> Presídium
+      </a>
+      <a href="#ubicacion" class="px-2.5 py-1 rounded-lg hover:bg-white transition-colors flex items-center gap-1.5">
+        <i class="fa-solid fa-location-dot text-gb-gold"></i> Mapa
+      </a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION / ENCABEZADO PRINCIPAL -->
+  <header id="inicio" class="relative track-pattern text-white pt-10 pb-20 sm:pt-14 sm:pb-28 overflow-hidden">
+    <!-- Elementos decorativos de laureles y líneas olímpicas -->
+    <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-gb-gold via-white to-gb-gold"></div>
+    <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full border border-white/10 pointer-events-none"></div>
+    <div class="absolute -right-12 -top-12 w-72 h-72 rounded-full border border-white/10 pointer-events-none"></div>
+    <div class="absolute -left-24 bottom-0 w-80 h-80 rounded-full border border-gb-gold/15 pointer-events-none"></div>
+
+    <div class="relative max-w-5xl mx-auto px-4 sm:px-6 text-center">
+      
+      <!-- Etiqueta Superior: INVITACIÓN OFICIAL -->
+      <div class="inline-flex items-center gap-2.5 px-5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-gb-gold/50 text-gb-goldLight text-xs sm:text-sm font-display font-bold tracking-[0.2em] uppercase mb-8 shadow-sm">
+        <i class="fa-solid fa-award text-gb-gold" aria-hidden="true"></i>
+        <span>INVITACIÓN OFICIAL</span>
+        <i class="fa-solid fa-award text-gb-gold" aria-hidden="true"></i>
+      </div>
+
+      <!-- Escudo Institucional Recreación Vectorial Fiel de Alta Nitidez -->
+      <div class="flex justify-center mb-6">
+        <div class="relative shield-float">
+          <!-- Resplandor detrás del escudo -->
+          <div class="absolute inset-2 bg-white/25 blur-2xl rounded-full"></div>
+          <svg class="relative w-36 h-44 sm:w-48 sm:h-56 drop-shadow-2xl" viewBox="0 0 220 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Escudo Oficial Escuela Primaria Gabino Barreda">
+            <path d="M110 6 L208 46 C204 148 168 208 110 254 C52 208 16 148 12 46 L110 6 Z" fill="#001B79"/>
+            <path d="M110 15 L199 51 C195 144 162 200 110 243 C58 200 25 144 21 51 L110 15 Z" stroke="#FFFFFF" stroke-width="5.5"/>
+            <path d="M23 92 L197 92 C190 158 158 204 110 241 C62 204 30 158 23 92 Z" fill="#FFFFFF"/>
+            <text x="110" y="76" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-weight="900" font-size="25" letter-spacing="1.5">PRIMARIA</text>
+            <text x="110" y="160" text-anchor="middle" fill="#001B79" font-family="Montserrat, sans-serif" font-weight="900" font-size="64" letter-spacing="5">G B</text>
+            <path id="heroShieldArc" d="M 46 181 Q 110 227 174 181" fill="transparent"/>
+            <text fill="#001B79" font-family="Montserrat, sans-serif" font-weight="900" font-size="23" letter-spacing="2.2">
+              <textPath href="#heroShieldArc" startOffset="50%" text-anchor="middle">OFICIAL</textPath>
+            </text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Nombre de la Institución y Clave -->
+      <h2 class="font-display font-extrabold text-xl sm:text-3xl tracking-wide text-white uppercase">
+        ESCUELA PRIMARIA “GABINO BARREDA”
+      </h2>
+      <div class="mt-2 inline-block px-4 py-1 rounded-lg bg-gb-deep/80 border border-white/15 text-sky-200 font-display font-bold text-xs sm:text-sm tracking-widest">
+        C.C.T. 21EPR01270
+      </div>
+
+      <!-- Texto Introductorio -->
+      <p class="mt-8 max-w-2xl mx-auto text-base sm:text-lg text-sky-100 font-medium leading-relaxed">
+        La Escuela Primaria “Gabino Barreda” se complace en invitar a usted a la inauguración de los:
+      </p>
+
+      <!-- Título Principal del Evento -->
+      <div class="mt-5 relative">
+        <h1 class="font-display font-black text-2xl sm:text-4xl md:text-5xl text-white leading-tight tracking-tight drop-shadow-sm">
+          “JUEGOS DEPORTIVOS NACIONALES ESCOLARES DE LA EDUCACIÓN BÁSICA <span class="gold-gradient-text">2026-2027</span>”
+        </h1>
+      </div>
+
+      <!-- Badge Destacado: ETAPA REGIÓN -->
+      <div class="mt-6 flex justify-center">
+        <div class="inline-flex items-center gap-3 px-6 sm:px-7 py-2.5 rounded-2xl bg-white text-gb-navy font-display font-black text-base sm:text-xl tracking-widest uppercase shadow-gold border-2 border-gb-gold">
+          <i class="fa-solid fa-medal text-gb-gold text-xl" aria-hidden="true"></i>
+          <span>ETAPA REGIÓN</span>
+          <i class="fa-solid fa-medal text-gb-gold text-xl" aria-hidden="true"></i>
+        </div>
+      </div>
+
+      <!-- Cuenta Regresiva Dinámica hasta el 10 de diciembre de 2026, 9:00 a.m. -->
+      <div class="mt-10 max-w-xl mx-auto no-print" aria-live="polite">
+        <p class="text-xs uppercase tracking-[0.2em] text-sky-200 font-semibold mb-3" id="countdown-label">
+          Faltan para la ceremonia de inauguración
+        </p>
+        <div id="countdown-container" class="grid grid-cols-4 gap-2 sm:gap-4">
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-2.5 sm:p-4">
+            <span id="cd-days" class="block font-display font-black text-2xl sm:text-4xl text-white tabular-nums">00</span>
+            <span class="text-[10px] sm:text-xs uppercase tracking-wider text-sky-200 font-semibold">Días</span>
+          </div>
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-2.5 sm:p-4">
+            <span id="cd-hours" class="block font-display font-black text-2xl sm:text-4xl text-white tabular-nums">00</span>
+            <span class="text-[10px] sm:text-xs uppercase tracking-wider text-sky-200 font-semibold">Horas</span>
+          </div>
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-2.5 sm:p-4">
+            <span id="cd-minutes" class="block font-display font-black text-2xl sm:text-4xl text-white tabular-nums">00</span>
+            <span class="text-[10px] sm:text-xs uppercase tracking-wider text-sky-200 font-semibold">Minutos</span>
+          </div>
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-2.5 sm:p-4">
+            <span id="cd-seconds" class="block font-display font-black text-2xl sm:text-4xl text-gb-goldLight tabular-nums">00</span>
+            <span class="text-[10px] sm:text-xs uppercase tracking-wider text-sky-200 font-semibold">Segundos</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Separador curvo inferior -->
+    <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none pointer-events-none">
+      <svg class="relative block w-full h-8 sm:h-12" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M0,0 C300,100 900,100 1200,0 L1200,120 L0,120 Z" fill="#F0F4FF"></path>
+      </svg>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 -mt-6 relative z-10 space-y-14 sm:space-y-16 pb-20">
+
+    <!-- SECCIÓN 1: DETALLES DEL EVENTO (FECHA, HORA, LUGAR) -->
+    <section id="detalles" class="reveal scroll-mt-28">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
+        
+        <!-- Tarjeta Fecha -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-card border border-gb-sky/80 flex flex-col items-center text-center hover:-translate-y-1 transition-transform duration-300">
+          <div class="w-14 h-14 rounded-2xl bg-gb-light text-gb-navy flex items-center justify-center text-2xl mb-4 border border-gb-sky">
+            <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
+          </div>
+          <span class="text-xs font-display font-bold uppercase tracking-widest text-gb-gold mb-1">Fecha</span>
+          <h3 class="font-display font-extrabold text-lg sm:text-xl text-gb-navy">
+            10 de diciembre de 2026
+          </h3>
+          <p class="text-xs text-slate-500 mt-1">Jueves • Jornada Inaugural</p>
+        </div>
+
+        <!-- Tarjeta Hora -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-card border border-gb-sky/80 flex flex-col items-center text-center hover:-translate-y-1 transition-transform duration-300">
+          <div class="w-14 h-14 rounded-2xl bg-gb-light text-gb-navy flex items-center justify-center text-2xl mb-4 border border-gb-sky">
+            <i class="fa-regular fa-clock" aria-hidden="true"></i>
+          </div>
+          <span class="text-xs font-display font-bold uppercase tracking-widest text-gb-gold mb-1">Hora</span>
+          <h3 class="font-display font-extrabold text-lg sm:text-xl text-gb-navy">
+            9:00 a. m.
+          </h3>
+          <p class="text-xs text-slate-500 mt-1">Ceremonia de Apertura</p>
+        </div>
+
+        <!-- Tarjeta Lugar -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 shadow-card border border-gb-sky/80 flex flex-col items-center text-center hover:-translate-y-1 transition-transform duration-300">
+          <div class="w-14 h-14 rounded-2xl bg-gb-light text-gb-navy flex items-center justify-center text-2xl mb-4 border border-gb-sky">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          </div>
+          <span class="text-xs font-display font-bold uppercase tracking-widest text-gb-gold mb-1">Lugar</span>
+          <h3 class="font-display font-extrabold text-base sm:text-lg text-gb-navy leading-snug">
+            Escuela Primaria Gabino Barreda
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1 font-medium">
+            Municipio de Guadalupe Victoria, Puebla.
+          </p>
+        </div>
+      </div>
+
+      <!-- Botones de Acción Rápida (Calendario / Compartir / Imprimir) -->
+      <div class="mt-7 flex flex-wrap items-center justify-center gap-3 sm:gap-3.5 no-print">
+        <button onclick="downloadICS()" class="bg-white hover:bg-gb-sky/40 text-gb-navy border-2 border-gb-navy font-display font-bold text-xs sm:text-sm px-4 sm:px-5 py-3 rounded-2xl shadow-sm transition-all flex items-center gap-2 active:scale-95">
+          <i class="fa-solid fa-calendar-plus text-gb-royal"></i>
+          <span>Calendario (.ics)</span>
+        </button>
+
+        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Inauguraci%C3%B3n+Juegos+Deportivos+Nacionales+Escolares+2026-2027&dates=20261210T150000Z/20261210T180000Z&details=Etapa+Regi%C3%B3n+-+Escuela+Primaria+Gabino+Barreda+(C.C.T.+21EPR01270)&location=Escuela+Primaria+Gabino+Barreda,+Guadalupe+Victoria,+Puebla" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-gb-sky/40 text-gb-navy border border-gb-sky font-display font-bold text-xs sm:text-sm px-4 sm:px-5 py-3 rounded-2xl shadow-sm transition-all flex items-center gap-2 active:scale-95">
+          <i class="fa-brands fa-google text-gb-royal"></i>
+          <span>Google Calendar</span>
+        </a>
+
+        <button onclick="shareInvitation()" class="bg-gb-navy hover:bg-gb-royal text-white font-display font-bold text-xs sm:text-sm px-5 sm:px-6 py-3 rounded-2xl shadow-md hover:shadow-lg transition-all flex items-center gap-2 active:scale-95">
+          <i class="fa-solid fa-share-nodes text-gb-gold"></i>
+          <span>Compartir Invitación</span>
+        </button>
+
+        <button onclick="window.print()" class="bg-white hover:bg-gb-sky/40 text-slate-700 border border-gb-sky font-display font-bold text-xs sm:text-sm px-4 py-3 rounded-2xl shadow-sm transition-all flex items-center gap-2 active:scale-95" title="Imprimir o guardar como PDF">
+          <i class="fa-solid fa-print text-gb-navy"></i>
+          <span class="hidden sm:inline">Imprimir / PDF</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: INVITADOS DE HONOR (PRESÍDIUM) -->
+    <section id="invitados" class="reveal scroll-mt-28">
+      <div class="bg-white rounded-[2rem] p-6 sm:p-10 md:p-12 shadow-card border border-gb-sky">
+        
+        <!-- Encabezado de Sección -->
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <div class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-gb-light text-gb-navy font-display font-bold text-xs uppercase tracking-widest mb-3">
+            <i class="fa-solid fa-star text-gb-gold" aria-hidden="true"></i>
+            <span>Presídium Oficial</span>
+          </div>
+          <h2 class="font-display font-black text-2xl sm:text-3xl text-gb-navy tracking-tight uppercase">
+            INVITADOS DE HONOR
+          </h2>
+          <div class="w-20 h-1.5 bg-gradient-to-r from-gb-navy via-gb-gold to-gb-navy mx-auto mt-3 rounded-full"></div>
+        </div>
+
+        <!-- Cuadrícula de los 9 Invitados de Honor -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          
+          <!-- Invitado 1 -->
+          <div class="group bg-gb-light/60 hover:bg-gb-navy transition-colors duration-300 rounded-2xl p-5 border border-gb-sky flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-gb-navy group-hover:bg-white text-white group-hover:text-gb-navy flex items-center justify-center flex-shrink-0 font-display font-bold text-sm transition-colors">
+              <i class="fa-solid fa-landmark" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-gb-navy group-hover:text-white transition-colors leading-snug">
+                Dra. María Fernanda Romero Solís
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 group-hover:text-sky-200 transition-colors mt-1">
+                Presidenta Municipal de Guadalupe Victoria.
+              </p>
+            </div>
+          </div>
+
+          <!-- Invitado 2 -->
+          <div class="group bg-gb-light/60 hover:bg-gb-navy transition-colors duration-300 rounded-2xl p-5 border border-gb-sky flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-gb-navy group-hover:bg-white text-white group-hover:text-gb-navy flex items-center justify-center flex-shrink-0 font-display font-bold text-sm transition-colors">
+              <i class="fa-solid fa-award" aria-hidden="true"></i>
+            </div>
+            <div class="flex items-center min-h-[2.5rem]">
+              <h3 class="font-display font-bold text-sm sm:text-base text-gb-navy group-hover:text-white transition-colors leading-snug">
+                Lic. Fabiola Fátima Palacios Loaiza.
+              </h3>
+            </div>
+          </div>
+
+          <!-- Invitado 3 -->
+          <div class="group bg-gb-light/60 hover:bg-gb-navy transition-colors duration-300 rounded-2xl p-5 border border-gb-sky flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-gb-navy group-hover:bg-white text-white group-hover:text-gb-navy flex items-center justify-center flex-shrink-0 font-display font-bold text-sm transition-colors">
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-gb-navy group-hover:text-white transition-colors leading-snug">
+                Dra. Beatriz Cabrera Salinas
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 group-hover:text-sky-200 transition-colors mt-1">
+                Jefa de Sector IV, Libres.
+              </p>
+            </div>
+          </div>
+
+          <!-- Invitado 4 -->
+          <div class="group bg-gb-light/60 hover:bg-gb-navy transition-colors duration-300 rounded-2xl p-5 border border-gb-sky flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-gb-navy group-hover:bg-white text-white group-hover:text-gb-navy flex items-center justify-center flex-shrink-0 font-display font-bold text-sm transition-colors">
+              <i class="fa-solid fa-person-running" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-gb-navy group-hover:text-white transition-colors leading-snug">
+                Mtro. Óscar Espinoza Barrios
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 group-hover:text-sky-200 transition-colors mt-1">
+                Coordinador Regional de Educación Física, Guadalupe Victoria.
+              </p>
+            </div>
+          </div>
+
+          <!-- Invitado 5 -->
+          <div class="group bg-gb-light/60 hover:bg-gb-navy transition-colors duration-300 rounded-2xl p-5 border border-gb-sky flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-gb-navy group-hover:bg-white text-white group-hover:text-gb-navy flex items-center justify-center flex-shrink-0 font-display font-bold text-sm transition-colors">
+              <i class="fa-solid fa-school" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-gb-navy group-hover:text-white transition-colors leading-snug">
+                Mtra. Marisol Carmona López
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 group-hover:text-sky-200 transition-colors mt-1">
+                Supervisora Escolar 014, Guadalupe Victoria, Puebla.
+              </p>
+            </div>
+          </div>
+
+          <!-- Invitado 6 -->
+          <div class="group bg-gb-light/60 hover:bg-gb-navy transition-colors duration-300 rounded-2xl p-5 border border-gb-sky flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-gb-navy group-hover:bg-white text-white group-hover:text-gb-navy flex items-center justify-center flex-shrink-0 font-display font-bold text-sm transition-colors">
+              <i class="fa-solid fa-trophy" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-gb-navy group-hover:text-white transition-colors leading-snug">
+                LEF. César Alejo Bello
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 group-hover:text-sky-200 transition-colors mt-1">
+                Supervisor de la Zona Escolar 014, Educación Física, Guadalupe Victoria.
+              </p>
+            </div>
+          </div>
+
+          <!-- Invitado 7 -->
+          <div class="group bg-gb-light/60 hover:bg-gb-navy transition-colors duration-300 rounded-2xl p-5 border border-gb-sky flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-gb-navy group-hover:bg-white text-white group-hover:text-gb-navy flex items-center justify-center flex-shrink-0 font-display font-bold text-sm transition-colors">
+              <i class="fa-solid fa-school" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-gb-navy group-hover:text-white transition-colors leading-snug">
+                Mtra. María del Rosario Esteban Méndez
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 group-hover:text-sky-200 transition-colors mt-1">
+                Supervisora Escolar Zona 055, Quimixtlán, Puebla.
+              </p>
+            </div>
+          </div>
+
+          <!-- Invitado 8 -->
+          <div class="group bg-gb-light/60 hover:bg-gb-navy transition-colors duration-300 rounded-2xl p-5 border border-gb-sky flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-gb-navy group-hover:bg-white text-white group-hover:text-gb-navy flex items-center justify-center flex-shrink-0 font-display font-bold text-sm transition-colors">
+              <i class="fa-solid fa-school" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-gb-navy group-hover:text-white transition-colors leading-snug">
+                Mtro. Pedro Diego Salazar
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 group-hover:text-sky-200 transition-colors mt-1">
+                Supervisor Escolar Zona 084, Chichiquila, Puebla.
+              </p>
+            </div>
+          </div>
+
+          <!-- Invitado 9 -->
+          <div class="group bg-gb-light/60 hover:bg-gb-navy transition-colors duration-300 rounded-2xl p-5 border border-gb-sky flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-gb-navy group-hover:bg-white text-white group-hover:text-gb-navy flex items-center justify-center flex-shrink-0 font-display font-bold text-sm transition-colors">
+              <i class="fa-solid fa-people-group" aria-hidden="true"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-sm sm:text-base text-gb-navy group-hover:text-white transition-colors leading-snug">
+                Lic. Olga Lidia Mendoza Huerta
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 group-hover:text-sky-200 transition-colors mt-1">
+                Presidenta de la APF de la Escuela Primaria “Gabino Barreda”.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: UBICACIÓN (MAPA INTERACTIVO) -->
+    <section id="ubicacion" class="reveal scroll-mt-28">
+      <div class="bg-white rounded-[2rem] p-6 sm:p-10 shadow-card border border-gb-sky">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
+          <div>
+            <div class="inline-flex items-center gap-2 text-gb-gold font-display font-bold text-xs uppercase tracking-widest mb-1">
+              <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+              <span>Sede Oficial</span>
+            </div>
+            <h2 class="font-display font-black text-2xl sm:text-3xl text-gb-navy uppercase">
+              Ubicación del Evento
+            </h2>
+            <p class="text-sm text-slate-600 mt-1">
+              Escuela Primaria Gabino Barreda, municipio de Guadalupe Victoria, Puebla.
+            </p>
+          </div>
+          
+          <div class="flex flex-wrap items-center gap-3 no-print">
+            <a href="https://www.google.com/maps/search/?api=1&query=19.2935844,-97.3482093" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-gb-navy hover:bg-gb-royal text-white font-display font-bold text-xs sm:text-sm px-5 py-3 rounded-2xl shadow-md transition-all active:scale-95">
+              <i class="fa-solid fa-map-pin text-gb-gold"></i>
+              <span>Abrir en Google Maps</span>
+            </a>
+
+            <a href="https://www.google.com/maps/dir/?api=1&destination=19.2935844,-97.3482093" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-gb-light hover:bg-gb-sky text-gb-navy font-display font-bold text-xs sm:text-sm px-5 py-3 rounded-2xl border border-gb-sky transition-colors active:scale-95">
+              <i class="fa-solid fa-diamond-turn-right text-gb-royal"></i>
+              <span>Cómo llegar</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contenedor responsivo para mapa interactivo -->
+        <div class="w-full h-[320px] sm:h-[420px] rounded-2xl border-2 border-gb-sky shadow-inner bg-slate-100 overflow-hidden">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d470.71774527182333!2d-97.34820928915482!3d19.29358439988429!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85c53133a7b81e77%3A0x805fa50ee429fac6!2sGabino%20Barreda!5e0!3m2!1ses!2smx!4v1795982260770!5m2!1ses!2smx" 
+            class="w-full h-full border-0 block"
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa interactivo de la Escuela Primaria Gabino Barreda">
+          </iframe>
+        </div>
+
+        <!-- Información visible solo al imprimir -->
+        <div class="hidden print-map-fallback mt-4 p-4 rounded-xl border border-slate-300 text-sm text-slate-700">
+          <strong>Coordenadas GPS:</strong> 19.2935844, -97.3482093 — Guadalupe Victoria, Puebla.
+        </div>
+
+        <!-- Barra de respaldo directo debajo del mapa -->
+        <div class="mt-4 pt-4 border-t border-gb-sky/60 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-600 no-print">
+          <span class="flex items-center gap-2 text-center sm:text-left">
+            <i class="fa-solid fa-circle-info text-gb-navy"></i>
+            <span>¿No puedes visualizar el mapa interactivo? Ábrelo directamente en tu aplicación de navegación:</span>
+          </span>
+          <a href="https://maps.google.com/?q=19.2935844,-97.3482093" target="_blank" rel="noopener noreferrer" class="font-display font-bold text-gb-navy hover:text-gb-royal underline underline-offset-2 whitespace-nowrap">
+            Ver en Google Maps →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: MENSAJE DE DESPEDIDA Y FIRMA -->
+    <section class="reveal">
+      <div class="relative track-pattern rounded-[2rem] p-8 sm:p-12 md:p-14 text-white text-center shadow-shield overflow-hidden">
+        <!-- Decoración sutil -->
+        <div class="absolute inset-0 border-2 border-white/10 rounded-[2rem] pointer-events-none"></div>
+        
+        <div class="relative max-w-2xl mx-auto">
+          <i class="fa-solid fa-quote-left text-3xl text-gb-gold/70 mb-4 block" aria-hidden="true"></i>
+          
+          <p class="text-base sm:text-lg md:text-xl text-sky-50 leading-relaxed font-medium">
+            Esperamos contar con su distinguida presencia y participación en este importante evento deportivo, que promueve la convivencia, el compañerismo y el espíritu deportivo entre nuestras niñas, niños y jóvenes.
+          </p>
+          
+          <p class="mt-5 text-base sm:text-lg text-sky-100 leading-relaxed">
+            Agradecemos de antemano su atención y esperamos tener el honor de contar con su asistencia.
+          </p>
+
+          <p class="mt-6 font-display font-black text-2xl sm:text-3xl gold-gradient-text tracking-wide">
+            ¡Muchas gracias!
+          </p>
+
+          <!-- Línea divisoria -->
+          <div class="w-24 h-0.5 bg-gb-gold/60 mx-auto my-8"></div>
+
+          <!-- Firma Institucional -->
+          <div class="flex flex-col items-center">
+            <span class="font-display font-bold text-xs sm:text-sm tracking-[0.25em] text-gb-goldLight uppercase">
+              ATENTAMENTE
+            </span>
+            <h3 class="mt-2 font-display font-extrabold text-xl sm:text-2xl text-white">
+              Escuela Primaria Gabino Barreda
+            </h3>
+            <span class="text-xs text-sky-200 font-semibold tracking-wider mt-1">
+              C.C.T. 21EPR01270 • Guadalupe Victoria, Puebla
+            </span>
+
+            <!-- Sello / Escudo sutil en firma -->
+            <div class="mt-6 opacity-90">
+              <svg class="w-14 h-16 mx-auto" viewBox="0 0 220 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M110 6 L208 46 C204 148 168 208 110 254 C52 208 16 148 12 46 L110 6 Z" fill="#001254"/>
+                <path d="M110 15 L199 51 C195 144 162 200 110 243 C58 200 25 144 21 51 L110 15 Z" stroke="#FFFFFF" stroke-width="5"/>
+                <path d="M23 92 L197 92 C190 158 158 204 110 241 C62 204 30 158 23 92 Z" fill="#FFFFFF"/>
+                <text x="110" y="76" text-anchor="middle" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-weight="900" font-size="25" letter-spacing="1.5">PRIMARIA</text>
+                <text x="110" y="160" text-anchor="middle" fill="#001B79" font-family="Montserrat, sans-serif" font-weight="900" font-size="64" letter-spacing="4">G B</text>
+                <path id="footerShieldArc" d="M 48 182 Q 110 226 172 182" fill="transparent"/>
+                <text fill="#001B79" font-family="Montserrat, sans-serif" font-weight="900" font-size="23" letter-spacing="2">
+                  <textPath href="#footerShieldArc" startOffset="50%" text-anchor="middle">OFICIAL</textPath>
+                </text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="bg-white border-t border-gb-sky py-6 text-center text-xs text-slate-500">
+    <div class="max-w-5xl mx-auto px-4">
+      <p class="font-semibold text-gb-navy">Juegos Deportivos Nacionales Escolares de la Educación Básica 2026-2027 • Etapa Región</p>
+      <p class="mt-1">Escuela Primaria “Gabino Barreda” | C.C.T. 21EPR01270 | Guadalupe Victoria, Puebla.</p>
+    </div>
+  </footer>
+
+  <!-- MODAL INTERACTIVO DE CONFIRMACIÓN DE ASISTENCIA (RSVP) -->
+  <div id="rsvp-modal" role="dialog" aria-modal="true" aria-labelledby="rsvp-modal-title" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-gb-deep/70 backdrop-blur-sm">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-gb-sky relative animate-modal">
+      <button onclick="closeRsvpModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-gb-light hover:bg-gb-sky text-gb-navy flex items-center justify-center transition-colors focus:outline-none focus:ring-2 focus:ring-gb-navy" aria-label="Cerrar ventana">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div id="rsvp-form-container">
+        <div class="text-center mb-6">
+          <div class="w-12 h-12 rounded-2xl bg-gb-navy text-white flex items-center justify-center mx-auto mb-3 text-xl">
+            <i class="fa-solid fa-clipboard-check text-gb-gold"></i>
+          </div>
+          <h3 id="rsvp-modal-title" class="font-display font-extrabold text-xl text-gb-navy">Confirmar Asistencia</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1">
+            Registre su participación para la Ceremonia de Inauguración (10 de dic. de 2026, 9:00 a. m.)
+          </p>
+        </div>
+
+        <form onsubmit="submitRsvp(event)" class="space-y-4">
+          <div>
+            <label for="guest-name" class="block text-xs font-display font-bold text-gb-navy uppercase mb-1">Nombre Completo y Título</label>
+            <input type="text" id="guest-name" required placeholder="Ej. Mtro. Juan Pérez García" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-gb-navy focus:ring-2 focus:ring-gb-navy/20 outline-none text-sm" />
+          </div>
+
+          <div>
+            <label for="guest-role" class="block text-xs font-display font-bold text-gb-navy uppercase mb-1">Cargo / Institución / Calidad de Asistente</label>
+            <input type="text" id="guest-role" required placeholder="Ej. Invitado de Honor / Director / Padre de Familia" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-gb-navy focus:ring-2 focus:ring-gb-navy/20 outline-none text-sm" />
+          </div>
+
+          <div>
+            <label for="guest-status" class="block text-xs font-display font-bold text-gb-navy uppercase mb-1">¿Asistirá al evento?</label>
+            <select id="guest-status" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-gb-navy focus:ring-2 focus:ring-gb-navy/20 outline-none text-sm bg-white">
+              <option value="Sí, asistiré con mucho gusto">Sí, asistiré con mucho gusto</option>
+              <option value="Asistirá un representante en mi nombre">Asistirá un representante en mi nombre</option>
+            </select>
+          </div>
+
+          <button type="submit" id="rsvp-submit-btn" class="w-full bg-gb-navy hover:bg-gb-royal text-white font-display font-bold text-sm py-3.5 rounded-xl shadow-md transition-all active:scale-95 flex items-center justify-center gap-2">
+            <span>Registrar Confirmación</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Mensaje de éxito dentro del modal -->
+      <div id="rsvp-success" class="hidden text-center py-4">
+        <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto mb-4 text-3xl">
+          <i class="fa-solid fa-circle-check"></i>
+        </div>
+        <h3 class="font-display font-extrabold text-xl text-gb-navy">¡Asistencia Confirmada!</h3>
+        <p id="rsvp-summary" class="text-sm text-slate-600 mt-2 leading-relaxed"></p>
+        <div class="mt-6 flex flex-col gap-2.5">
+          <button onclick="sendWhatsAppConfirmation()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold text-sm py-3 rounded-xl shadow-sm transition-all flex items-center justify-center gap-2">
+            <i class="fa-brands fa-whatsapp text-lg"></i>
+            <span>Enviar respaldo por WhatsApp</span>
+          </button>
+          <button onclick="editRsvp()" class="w-full bg-white hover:bg-slate-50 text-slate-600 border border-slate-200 font-display font-bold text-xs py-2.5 rounded-xl transition-colors">
+            Modificar datos registrados
+          </button>
+          <button onclick="closeRsvpModal()" class="w-full bg-gb-light hover:bg-gb-sky text-gb-navy font-display font-bold text-xs py-2.5 rounded-xl transition-colors">
+            Volver a la invitación
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NOTIFICACIÓN TOAST FLOTANTE -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 bg-gb-navy text-white px-5 py-3.5 rounded-2xl shadow-xl border border-gb-gold/50 flex items-center gap-3 text-sm font-medium max-w-sm pointer-events-none">
+    <i class="fa-solid fa-circle-info text-gb-gold text-lg"></i>
+    <span id="toast-message">Mensaje</span>
+  </div>
+
+  <!-- REPRODUCTOR DE MÚSICA DE FONDO (AUDIO NATIVO DESDE GITHUB + BOTÓN FLOTANTE) -->
+  <audio id="bg-audio" preload="auto" loop playsinline>
+    <source src="./14%20HIMNO%20AL%20DEPORTE%20-%20(L)(M)%20Carmelita%20Molina%20del%20R%C3%ADo.mp3" type="audio/mpeg" />
+  </audio>
+
+  <div id="music-control" class="fixed bottom-5 left-5 z-40 no-print">
+    <button onclick="toggleMusic()" id="music-btn" class="group bg-gb-navy/95 hover:bg-gb-royal backdrop-blur-md text-white pl-3.5 pr-4 py-2.5 rounded-full shadow-xl border border-gb-gold/60 flex items-center gap-2.5 transition-all active:scale-95" aria-label="Reproducir o pausar Himno Deportivo">
+      <span class="relative flex h-8 w-8 items-center justify-center rounded-full bg-gb-gold text-gb-navy shadow-inner">
+        <i id="music-icon" class="fa-solid fa-play text-xs ml-0.5"></i>
+        <span id="music-ping" class="hidden animate-ping absolute inline-flex h-full w-full rounded-full bg-gb-gold opacity-50"></span>
+      </span>
+      <div class="text-left leading-tight">
+        <span id="music-status-title" class="block font-display font-bold text-xs text-white">Himno Deportivo</span>
+        <span id="music-status-sub" class="block text-[10px] text-gb-goldLight font-medium">Toca para activar</span>
+      </div>
+    </button>
+  </div>
+
+  <!-- SCRIPTS DE INTERACTIVIDAD -->
+  <script>
+    // =========================================================================
+    // CONFIGURACIÓN DE DESTINO DE CONFIRMACIÓN (FORMSPREE)
+    // =========================================================================
+    const RSVP_ENDPOINT_URL = "https://formspree.io/f/moedzgze";
+    const STORAGE_KEY = 'gb_rsvp_2026_v1';
+
+    // 1. Cuenta regresiva hasta el 10 de diciembre de 2026 a las 9:00 a. m. (UTC-6)
+    const eventDate = new Date('2026-12-10T09:00:00-06:00').getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = eventDate - now;
+
+      if (distance <= 0) {
+        document.getElementById('countdown-label').textContent = '¡El gran día ha llegado!';
+        document.getElementById('cd-days').textContent = '00';
+        document.getElementById('cd-hours').textContent = '00';
+        document.getElementById('cd-minutes').textContent = '00';
+        document.getElementById('cd-seconds').textContent = '00';
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // 2. Animaciones al hacer scroll (Intersection Observer)
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // 3. Sistema de Notificación Toast
+    let toastTimeout;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = message;
+      toast.classList.remove('translate-y-24', 'opacity-0');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0');
+      }, 4000);
+    }
+
+    // 4. Descarga de archivo de calendario (.ics)
+    function downloadICS() {
+      const icsContent = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Escuela Primaria Gabino Barreda//Invitacion Oficial//ES',
+        'BEGIN:VEVENT',
+        'UID:juegos-deportivos-2026-21EPR01270@gabinobarreda.edu.mx',
+        'DTSTAMP:20261129T120000Z',
+        'DTSTART:20261210T150000Z',
+        'DTEND:20261210T180000Z',
+        'SUMMARY:Inauguración Juegos Deportivos Nacionales Escolares 2026-2027 (Etapa Región)',
+        'DESCRIPTION:La Escuela Primaria "Gabino Barreda" (C.C.T. 21EPR01270) le invita a la inauguración de los Juegos Deportivos Nacionales Escolares de la Educación Básica 2026-2027 - Etapa Región.',
+        'LOCATION:Escuela Primaria Gabino Barreda, Guadalupe Victoria, Puebla',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.setAttribute('download', 'Inauguracion_Juegos_Deportivos_Gabino_Barreda_2026.ics');
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      URL.revokeObjectURL(url);
+      showToast('Archivo de calendario (.ics) descargado.');
+    }
+
+    // 5. Compartir Invitación
+    function shareInvitation() {
+      const shareText = '🏅 INVITACIÓN OFICIAL\nEscuela Primaria “Gabino Barreda” (C.C.T. 21EPR01270)\nInauguración de los “Juegos Deportivos Nacionales Escolares de la Educación Básica 2026-2027” - ETAPA REGIÓN.\n📅 Fecha: 10 de diciembre de 2026\n🕘 Hora: 9:00 a. m.\n📍 Lugar: Escuela Primaria Gabino Barreda, Guadalupe Victoria, Puebla.';
+      
+      if (navigator.share) {
+        navigator.share({
+          title: 'Invitación Oficial - Primaria Gabino Barreda',
+          text: shareText,
+          url: window.location.href
+        }).catch(() => {});
+      } else {
+        const textArea = document.createElement('textarea');
+        textArea.value = shareText + '\n' + window.location.href;
+        document.body.appendChild(textArea);
+        textArea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textArea);
+        showToast('Invitación copiada al portapapeles para compartir.');
+      }
+    }
+
+    // 6. Modal de Confirmación de Asistencia (RSVP) conectado a Formspree
+    let lastConfirmedData = null;
+
+    function loadSavedRsvp() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          lastConfirmedData = JSON.parse(saved);
+          updateNavRsvpBadge(true);
+        }
+      } catch (e) {
+        console.warn('No se pudo leer almacenamiento local.');
+      }
+    }
+
+    function updateNavRsvpBadge(confirmed) {
+      const btn = document.getElementById('nav-rsvp-btn');
+      const text = document.getElementById('nav-rsvp-text');
+      if (confirmed) {
+        btn.classList.remove('bg-gb-navy', 'hover:bg-gb-royal');
+        btn.classList.add('bg-emerald-700', 'hover:bg-emerald-800');
+        text.textContent = 'Asistencia Confirmada';
+      } else {
+        btn.classList.add('bg-gb-navy', 'hover:bg-gb-royal');
+        btn.classList.remove('bg-emerald-700', 'hover:bg-emerald-800');
+        text.textContent = 'Confirmar Asistencia';
+      }
+    }
+
+    function populateRsvpSummary(data) {
+      const summaryEl = document.getElementById('rsvp-summary');
+      summaryEl.textContent = '';
+
+      const p1 = document.createTextNode('Muchas gracias, ');
+      const strongName = document.createElement('strong');
+      strongName.className = 'text-gb-navy';
+      strongName.textContent = data.name;
+      const p2 = document.createTextNode(` (${data.role}). `);
+      const br = document.createElement('br');
+      const p3 = document.createTextNode('Su asistencia ha sido enviada y registrada correctamente: ');
+      const emStatus = document.createElement('em');
+      emStatus.textContent = `"${data.status}"`;
+
+      summaryEl.append(p1, strongName, p2, br, p3, emStatus);
+    }
+
+    function openRsvpModal() {
+      const modal = document.getElementById('rsvp-modal');
+      if (lastConfirmedData) {
+        populateRsvpSummary(lastConfirmedData);
+        document.getElementById('rsvp-form-container').classList.add('hidden');
+        document.getElementById('rsvp-success').classList.remove('hidden');
+      } else {
+        document.getElementById('rsvp-form-container').classList.remove('hidden');
+        document.getElementById('rsvp-success').classList.add('hidden');
+      }
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function editRsvp() {
+      if (lastConfirmedData) {
+        document.getElementById('guest-name').value = lastConfirmedData.name;
+        document.getElementById('guest-role').value = lastConfirmedData.role;
+        document.getElementById('guest-status').value = lastConfirmedData.status;
+      }
+      document.getElementById('rsvp-success').classList.add('hidden');
+      document.getElementById('rsvp-form-container').classList.remove('hidden');
+    }
+
+    function closeRsvpModal() {
+      const modal = document.getElementById('rsvp-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    async function submitRsvp(event) {
+      event.preventDefault();
+      const name = document.getElementById('guest-name').value.trim();
+      const role = document.getElementById('guest-role').value.trim();
+      const status = document.getElementById('guest-status').value;
+      const submitBtn = document.getElementById('rsvp-submit-btn');
+
+      if (!name || !role) return;
+
+      const originalBtnHTML = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Enviando registro...</span>';
+
+      lastConfirmedData = {
+        name,
+        role,
+        status,
+        evento: 'Juegos Deportivos Nacionales Escolares 2026-2027 - Etapa Región',
+        fecha_registro: new Date().toLocaleString('es-MX')
+      };
+
+      try {
+        const response = await fetch(RSVP_ENDPOINT_URL, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            Nombre_Completo: name,
+            Cargo_o_Institucion: role,
+            Respuesta_Asistencia: status,
+            Evento: lastConfirmedData.evento,
+            Fecha_de_Confirmacion: lastConfirmedData.fecha_registro
+          })
+        });
+
+        if (!response.ok) {
+          throw new Error('Error en el envío');
+        }
+
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(lastConfirmedData));
+        } catch (e) {}
+
+        updateNavRsvpBadge(true);
+        populateRsvpSummary(lastConfirmedData);
+
+        document.getElementById('rsvp-form-container').classList.add('hidden');
+        document.getElementById('rsvp-success').classList.remove('hidden');
+        showToast('¡Confirmación enviada y registrada con éxito!');
+      } catch (error) {
+        showToast('Hubo un problema de conexión. Puedes enviar tu respaldo por WhatsApp.');
+        populateRsvpSummary(lastConfirmedData);
+        document.getElementById('rsvp-form-container').classList.add('hidden');
+        document.getElementById('rsvp-success').classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnHTML;
+      }
+    }
+
+    function sendWhatsAppConfirmation() {
+      if (!lastConfirmedData) return;
+      const msg = encodeURIComponent(
+        `Hola, confirmo mi asistencia a la inauguración de los *Juegos Deportivos Nacionales Escolares 2026-2027 (Etapa Región)* en la Escuela Primaria “Gabino Barreda”.\n\n` +
+        `👤 *Nombre:* ${lastConfirmedData.name}\n` +
+        `🏅 *Cargo/Calidad:* ${lastConfirmedData.role}\n` +
+        `✅ *Respuesta:* ${lastConfirmedData.status}`
+      );
+      window.open(`https://wa.me/?text=${msg}`, '_blank', 'noopener,noreferrer');
+    }
+
+    // Cerrar modal al hacer clic fuera de él o presionar Escape
+    document.getElementById('rsvp-modal').addEventListener('click', function(e) {
+      if (e.target === this) {
+        closeRsvpModal();
+      }
+    });
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeRsvpModal();
+      }
+    });
+
+    // Inicializar estado guardado de RSVP al cargar
+    loadSavedRsvp();
+
+    // =========================================================================
+    // 7. MÚSICA DE FONDO CON AUDIO NATIVO (HIMNO AL DEPORTE - GITHUB)
+    // =========================================================================
+    const bgAudio = document.getElementById('bg-audio');
+    let isMusicPlaying = false;
+
+    function updateMusicUI(playing) {
+      isMusicPlaying = playing;
+      const icon = document.getElementById('music-icon');
+      const ping = document.getElementById('music-ping');
+      const sub = document.getElementById('music-status-sub');
+
+      if (playing) {
+        icon.className = 'fa-solid fa-pause text-xs';
+        ping.classList.remove('hidden');
+        sub.textContent = 'Reproduciendo...';
+      } else {
+        icon.className = 'fa-solid fa-play text-xs ml-0.5';
+        ping.classList.add('hidden');
+        sub.textContent = 'Toca para activar';
+      }
+    }
+
+    async function attemptPlayMusic() {
+      if (!bgAudio) return;
+      try {
+        bgAudio.volume = 0.75;
+        await bgAudio.play();
+        updateMusicUI(true);
+      } catch (err) {
+        // Si el navegador bloquea el autoplay antes de interactuar, queda listo para el primer toque/clic
+        updateMusicUI(false);
+      }
+    }
+
+    function toggleMusic() {
+      if (!bgAudio) return;
+      if (!bgAudio.paused) {
+        bgAudio.pause();
+        updateMusicUI(false);
+      } else {
+        attemptPlayMusic();
+      }
+    }
+
+    bgAudio.addEventListener('play', () => updateMusicUI(true));
+    bgAudio.addEventListener('pause', () => updateMusicUI(false));
+    bgAudio.addEventListener('error', () => {
+      updateMusicUI(false);
+      showToast('Verifica que el archivo MP3 esté en la misma carpeta en GitHub.');
+    });
+
+    // Intentar reproducir al cargar la página
+    window.addEventListener('DOMContentLoaded', () => {
+      attemptPlayMusic();
+    });
+
+    // Desbloqueo automático de audio al primer toque/clic si el navegador bloqueó el autoplay
+    function unlockAudioOnFirstInteraction() {
+      if (bgAudio && bgAudio.paused) {
+        attemptPlayMusic();
+      }
+      document.removeEventListener('click', unlockAudioOnFirstInteraction);
+      document.removeEventListener('touchstart', unlockAudioOnFirstInteraction);
+    }
+    document.addEventListener('click', unlockAudioOnFirstInteraction, { once: true });
+    document.addEventListener('touchstart', unlockAudioOnFirstInteraction, { once: true });
+  </script>
+</body>
+</html>
